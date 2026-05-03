@@ -1,0 +1,16 @@
+body {
+    background-color: gainsboro;
+}
+.mason {
+    height: 230px;
+    margin: right;
+}
+
+table {
+  width: 80%;
+  margin: auto;
+  border-collapse: collapse;
+  background-color: gainsboro;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-style: solid;
+}
